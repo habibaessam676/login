@@ -602,7 +602,6 @@ code {
       <ul class="nav__links">
         <li><a href="#hero">Home</a></li>
         <li><a href="#features">Features</a></li>
-        <li><a href="#stats">About</a></li>
         <li><a href="#login">Login</a></li>
       </ul>
     </div>
@@ -618,6 +617,41 @@ code {
       <a href="#login" class="hero__cta">Get Started</a>
     </div>
   </section>
+
+    <!-- Login Section -->
+    <section id="login" class="login-section">
+      <div class="login-section__container">
+        <h2 class="login-section__title">Access Your Portal</h2>
+        <p class="login-section__subtitle">Sign in to manage your teaching materials and courses</p>
+  
+        <div class="auth">
+          <div class="auth__card">
+                <header class="auth__header">
+            <img src="short logo PS.png" alt="Digital Marketing" style="width: 80px; height: auto; margin: 0 auto 10px;">
+            <h1>Faculty Login</h1>
+            <p class="auth__subtitle">Enter your credentials to access your portal.</p>
+          </header>
+  
+          <form id="loginForm" class="form" novalidate>
+            <div class="field">
+              <label for="username" style="text-align: left;">Username</label>
+              <input id="username" name="username" type="text" autocomplete="username" required placeholder="e.g., prof.amina" />
+            </div>
+  
+            <div class="field">
+              <label for="password" style="text-align: left;">Password</label>
+              <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Your password" />
+            </div>
+  
+            <div id="message" class="message" aria-live="polite"></div>
+  
+            <button class="btn" type="submit">Sign in</button>
+          </form>
+        </div>
+      </div>
+      </div>
+    </section>
+
 
   <!-- Features Section -->
   <section id="features" class="features">
@@ -672,62 +706,6 @@ code {
           </p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Stats Section -->
-  <section id="stats" class="stats">
-    <div class="stats__container">
-      <div class="stat">
-        <div class="stat__number">500+</div>
-        <p class="stat__label">Active Instructors</p>
-      </div>
-      <div class="stat">
-        <div class="stat__number">10K+</div>
-        <p class="stat__label">Teaching Materials</p>
-      </div>
-      <div class="stat">
-        <div class="stat__number">50K+</div>
-        <p class="stat__label">Student Access</p>
-      </div>
-      <div class="stat">
-        <div class="stat__number">99.9%</div>
-        <p class="stat__label">Uptime</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Login Section -->
-  <section id="login" class="login-section">
-    <div class="login-section__container">
-      <h2 class="login-section__title">Access Your Portal</h2>
-      <p class="login-section__subtitle">Sign in to manage your teaching materials and courses</p>
-
-      <div class="auth">
-        <div class="auth__card">
-              <header class="auth__header">
-          <img src="short logo PS.png" alt="Digital Marketing" style="width: 80px; height: auto; margin: 0 auto 10px;">
-          <h1>Faculty Login</h1>
-          <p class="auth__subtitle">Enter your credentials to access your portal.</p>
-        </header>
-
-        <form id="loginForm" class="form" novalidate>
-          <div class="field">
-            <label for="username" style="text-align: left;">Username</label>
-            <input id="username" name="username" type="text" autocomplete="username" required placeholder="e.g., prof.amina" />
-          </div>
-
-          <div class="field">
-            <label for="password" style="text-align: left;">Password</label>
-            <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Your password" />
-          </div>
-
-          <div id="message" class="message" aria-live="polite"></div>
-
-          <button class="btn" type="submit">Sign in</button>
-        </form>
-      </div>
-    </div>
     </div>
   </section>
 
